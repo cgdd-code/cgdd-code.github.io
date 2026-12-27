@@ -43,4 +43,6 @@ Die Gestaltung entstand mit [taste-skill](https://github.com/Leonxlnx/taste-skil
 
 ## Rechte
 
+Der Code steht unter der [MIT-Lizenz](LICENSE). Ausgenommen sind das Vorwort und die übrigen Texte unter `content/` sowie die Bilder unter `assets/` und `src/og-*.png`.
+
 Die Schrift Figtree steht unter der [SIL Open Font License](src/fonts/OFL.txt). Die Bildschirmfotos stammen aus den jeweiligen Projekten und zeigen erfundene Daten. Im großen Bild von WikiNachEpub sind Fotos von Wikimedia Commons zu sehen, dazu gehören die [Bildnachweise](https://cgdd-code.github.io/WikiNachEpub/credits.html).
