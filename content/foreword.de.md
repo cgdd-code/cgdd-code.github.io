@@ -1,0 +1,5 @@
+Jeder und seine Mutter kann Programme schreiben (lassen) – Überraschung: ich auch. Bei meinen ersten Gehversuchen sind aus privaten Anforderungen leidlich nützliche, leidlich funktionale und leidlich getestete Tools rausgefallen, von denen ich mir vorstellen kann, dass die auch anderen Menschen evtl. helfen könnten.
+
+Als Beispiel: Die Möglichkeit, das Chinaböller-EKG-Gerät auch auf dem Rechner per Bluetooth auslesen zu können, wollte ich haben. Claude Code hat die vorhandenen Apps analysiert und als Ergebnis gibt es jetzt etwas Dokumentation zu dem Mini-EKG-Monitor UND ein Programm mit vielen Auswertungen und Archivfunktionen – unabhängig vom Hersteller.
+
+Oder mein total dringender Bedarf, am Urlaubspool auf dem E-Reader offline in all den Artikeln zu schmökern, die Wikipedia in [„List of people claimed to be Jesus“](https://en.wikipedia.org/wiki/List_of_people_claimed_to_be_Jesus) verlinkt. Da hatte ich die Wikipedia-Buchfunktion nutzen wollen – stellt sich raus: gibt es nicht mehr so wie früher. Als halbwegs hilfreicher Ersatz gibt es nun aber WikiNachEpub.

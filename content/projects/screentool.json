@@ -1,0 +1,55 @@
+{
+  "name": "screentool",
+  "status": "ready",
+  "order": 30,
+  "color": "#bfe0dc",
+  "layout": "flip",
+  "images": [
+    {
+      "de": "docs/bilder/stv-karten-de.png",
+      "en": "docs/bilder/stv-karten-en.png",
+      "alt": {
+        "de": "Acht Screenshots als Karten, darunter ein rotes Fahrrad, ein Strandbild und eine Rechnung, links die Filter",
+        "en": "Eight screenshots as cards, among them a red bicycle, a beach and an invoice, with filters on the left"
+      },
+      "caption": {
+        "de": "Erfundene Screenshots im Viewer, jeder mit einer kurzen Beschreibung.",
+        "en": "Invented screenshots in the viewer, each with a short description."
+      }
+    },
+    {
+      "de": "docs/bilder/stv-reise-de.png",
+      "en": "docs/bilder/stv-reise-en.png",
+      "alt": {
+        "de": "Buchungsbestätigung für Honolulu, rechts die Beschreibung mit gelb markiertem Suchwort Hawaii",
+        "en": "Booking confirmation for Honolulu with a description on the right and the search word Hawaii highlighted"
+      },
+      "caption": {
+        "de": "Da ist sie ja, die Buchung. Auch sie ist ausgedacht.",
+        "en": "There’s the booking. It’s made up as well."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "Screenshots durchsuchen",
+    "claim": "Irgendwo war doch dieser Screenshot",
+    "body": [
+      "Im Februar die Reise gebucht, die Bestätigung schnell als Screenshot gesichert. Im September stehst du am Schalter, brauchst die Buchungsnummer und hast Tausende Bilder zum Durchwühlen. Mit screentool tippst du „Hawaii“ und hast sie.",
+      "Der Indexer liest auf deinem Mac den Text aus den Bildern, und eine lokale KI beschreibt, was darauf zu sehen ist. Deshalb findest du auch das rote Fahrrad, obwohl das nirgends im Bild geschrieben steht. Gesucht wird im Browser. Soll das vom Handy aus klappen, legst du eine verschlüsselte Kopie auf deinen eigenen S3-Speicher.",
+      "Fragen in ganzen Sätzen gehen inzwischen auch: „Wann ist mein Termin beim Zahnarzt?“ Zur Antwort bekommst du gleich das Bild dazu. Schau ruhig nach, die KI liegt auch mal daneben."
+    ],
+    "limits": "Ohne Mac kein Einlesen. Und die Verschlüsselung hat eine KI geschrieben, unabhängige Fachleute haben sie nicht geprüft.",
+    "needs": "Einlesen: Mac mit Apple-Chip ab macOS 15. Suchen: jeder aktuelle Browser"
+  },
+  "en": {
+    "tagline": "Search your screenshots",
+    "claim": "I know I took a screenshot of that",
+    "body": [
+      "You booked the trip in February and saved the confirmation as a quick screenshot. In September you’re at the counter, you need the booking number, and there are thousands of images to dig through. With screentool you type “Hawaii” and there it is.",
+      "The indexer on your Mac reads the text in your images while a local AI describes what they show. That’s how it finds the red bicycle even though nobody wrote “red bicycle” on it. You search in a browser. To do that from your phone, put an encrypted copy on your own S3 storage.",
+      "By now you can ask whole questions too, like “When is my dentist appointment?” The answer comes with the image it was taken from. Do check it, because the AI gets things wrong now and then."
+    ],
+    "limits": "Indexing needs a Mac. And the encryption was written by an AI and hasn’t been reviewed by independent experts.",
+    "needs": "Indexing: Mac with Apple silicon, macOS 15 or later. Searching: any current browser"
+  }
+}

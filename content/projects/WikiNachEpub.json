@@ -1,0 +1,74 @@
+{
+  "name": "WikiNachEpub",
+  "status": "ready",
+  "order": 50,
+  "color": "#e2e2da",
+  "layout": "wide",
+  "images": [
+    {
+      "de": "site/images/hero-de.jpg",
+      "en": "site/images/hero-en.jpg",
+      "alt": {
+        "de": "Die ganze Oberfläche von WikiNachEpub: links die Artikelsuche, rechts Buchinhalt, Lesegerät und Cover",
+        "en": "The whole WikiNachEpub interface: article search on the left, book contents, reading device and cover on the right"
+      },
+      "caption": {
+        "de": "Alles auf einer Seite: links suchst du Artikel aus, rechts wächst das Buch.",
+        "en": "All on one page: pick articles on the left and watch the book grow on the right."
+      },
+      "credit": {
+        "url": "https://cgdd-code.github.io/WikiNachEpub/credits.html",
+        "de": [
+          "Die Vorschaubilder im Cover-Bereich stammen aus dem Wikipedia-Artikel „Kolosseum“, von verschiedenen Urhebern, unter CC BY-SA, CC BY, CC0 oder gemeinfrei.",
+          "Alle Bildnachweise"
+        ],
+        "en": [
+          "The thumbnails in the cover section come from the Wikipedia article “Colosseum”, by various authors, under CC BY-SA, CC BY, CC0 or in the public domain.",
+          "All image credits"
+        ]
+      }
+    },
+    {
+      "de": "site/images/category-de.png",
+      "en": "site/images/category-en.png",
+      "alt": {
+        "de": "Liste von Artikeln der Kategorie Brunnen in Rom, einige sind angehakt",
+        "en": "List of articles in the category Fountains in Rome, some of them ticked"
+      },
+      "caption": {
+        "de": "Achtzehn Einträge zu Brunnen in Rom. Man muss ja nicht alle nehmen.",
+        "en": "Fountains in Rome, as a list. You don’t have to take them all."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "Wikipedia als E-Book",
+    "claim": "Ein Reiseführer aus lauter Wikipedia-Artikeln",
+    "body": [
+      "Kolosseum, Pantheon, fünf Brunnen und vorne ein eigenes Vorwort: Fertig ist das Büchlein für die Romreise. Abends im Hotel liest du auf dem E-Reader nach, was du tagsüber gesehen hast, auch ohne Netz.",
+      "Artikel suchst du einzeln aus, holst sie aus einer Kategorie oder übernimmst alles, was ein Listenartikel verlinkt. WikiNachEpub wirft Bearbeiten-Links und Navigationskästen raus und richtet den Rest für Kindle, Kobo, Tolino und andere Geräte her. Fürs Cover gibt es einen Editor. Mit Würfel, falls dir nichts einfällt.",
+      "Installieren musst du nichts, das ganze Programm steckt in einer HTML-Datei. Woher Texte und Bilder stammen, steht hinten im Buch."
+    ],
+    "limits": "Zum Laden der Artikel brauchst du Internet. Nicht jede Formatierung übersteht den Umzug, Lagekarten verlieren zum Beispiel ihre Markierung. Und bei Hunderten Artikeln wird es zäh.",
+    "needs": "Browser, Mac oder Windows",
+    "try": {
+      "label": "Im Browser starten",
+      "url": "https://cgdd-code.github.io/WikiNachEpub/app/"
+    }
+  },
+  "en": {
+    "tagline": "Wikipedia as an e-book",
+    "claim": "A travel guide made of Wikipedia articles",
+    "body": [
+      "The Colosseum, the Pantheon, five fountains and a foreword of your own: that’s your little book for the trip to Rome. In the evening you read up on what you saw that day, on your e-reader, with or without a signal.",
+      "Pick articles one by one, take them from a category, or grab everything a list article links to. WikiNachEpub throws out edit links and navigation boxes and gets the rest ready for Kindle, Kobo, Tolino and other readers. There’s an editor for the cover, with a dice button for when you’re out of ideas.",
+      "Nothing to install, since the whole program is one HTML file. The sources of texts and images are listed at the back of the book."
+    ],
+    "limits": "You need internet access to load the articles. Some formatting gets lost on the way, and location maps lose their markers, for example. With hundreds of articles, things get slow.",
+    "needs": "Browser, Mac or Windows",
+    "try": {
+      "label": "Start in browser",
+      "url": "https://cgdd-code.github.io/WikiNachEpub/app/"
+    }
+  }
+}

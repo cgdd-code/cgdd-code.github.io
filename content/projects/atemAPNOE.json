@@ -1,0 +1,63 @@
+{
+  "name": "atemAPNOE",
+  "status": "ready",
+  "order": 10,
+  "color": "#cfe0f6",
+  "layout": "split",
+  "images": [
+    {
+      "de": "docs/screenshots/de/03-zoom-tooltip.png",
+      "en": "docs/screenshots/en/03-zoom-tooltip.png",
+      "alt": {
+        "de": "Fünf Minuten einer Nacht in atemAPNOE: Kurve des Atemflusses, darüber ein Infofeld mit Druck, Leckage und Atemfrequenz",
+        "en": "Five minutes of a night in atemAPNOE: the airflow curve with a box showing pressure, leak and breathing rate"
+      },
+      "caption": {
+        "de": "Fünf Minuten aus einer erfundenen Nacht. Das Fadenkreuz nennt alle Werte zum selben Moment.",
+        "en": "Five minutes from a made-up night. The crosshair lists every value at that moment."
+      }
+    },
+    {
+      "de": "docs/screenshots/de/06-overview.png",
+      "en": "docs/screenshots/en/06-overview.png",
+      "alt": {
+        "de": "Zwei Balkendiagramme über 60 Tage: Nutzungsdauer und Atemaussetzer pro Stunde",
+        "en": "Two bar charts covering 60 days: hours of use and breathing pauses per hour"
+      },
+      "caption": {
+        "de": "Zwei Monate am Stück, ebenfalls mit Beispieldaten.",
+        "en": "Two months in one go, sample data again."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "Beatmungsdaten auswerten",
+    "claim": "Was hat das Beatmungsgerät nachts eigentlich aufgezeichnet?",
+    "body": [
+      "Eine ganze Menge: Atemfluss, Maskendruck, Leckage, jeden gezählten Atemaussetzer. atemAPNOE liest den Export eines ResMed-Geräts und zeichnet daraus die Nacht nach. Zieh mit der Maus einen Bereich auf, und aus acht Stunden werden fünf Minuten, Atemzug für Atemzug.",
+      "Das Gerät selbst hebt die detaillierten Nächte nur eine begrenzte Zeit auf. Wer länger zurückschauen will, schaltet das Archiv ein. Vor jedem Import zeigt dann ein Prüfbericht, was neu ist, was schon da war und wo sich etwas widerspricht.",
+      "Ins Internet kann das Programm nicht, eine Sicherheitsregel sperrt das. Den Bericht für den nächsten Arzttermin gibt es als PDF. Diagnose und Seriennummer stehen nur drin, wenn du das willst."
+    ],
+    "limits": "Getestet ist das alles mit genau einem Gerät, einem Stellar 150. Bei anderen Modellen können Werte falsch sein, ohne dass es auffällt. Das hier ist kein Medizinprodukt, also bitte keine Therapieentscheidung daraus ableiten.",
+    "needs": "Browser, Mac oder Windows",
+    "try": {
+      "label": "Im Browser öffnen",
+      "url": "https://cgdd-code.github.io/atemAPNOE/app/"
+    }
+  },
+  "en": {
+    "tagline": "Analyse ventilator data",
+    "claim": "What did the ventilator actually record last night?",
+    "body": [
+      "Quite a lot: airflow, mask pressure, leaks, every breathing pause it counted. atemAPNOE reads the export from a ResMed device and redraws the night. Drag across a stretch and eight hours shrink to five minutes, breath by breath.",
+      "The device only keeps its detailed nights for a while. If you want to look back further, switch on the archive. Before each import you get a check report showing what is new, what was already there and where something doesn’t add up.",
+      "It can’t go online, because a security rule blocks that. There’s a PDF report for your next appointment, and your diagnosis and serial number only appear in it if you say so."
+    ],
+    "limits": "All of this has been tested with exactly one device, a Stellar 150. Other models may show wrong values without any warning. It isn’t a medical device, so please don’t base therapy decisions on it.",
+    "needs": "Browser, Mac or Windows",
+    "try": {
+      "label": "Open in browser",
+      "url": "https://cgdd-code.github.io/atemAPNOE/app/"
+    }
+  }
+}

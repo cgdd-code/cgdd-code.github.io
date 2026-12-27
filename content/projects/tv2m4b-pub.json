@@ -1,0 +1,56 @@
+{
+  "name": "tv2m4b",
+  "status": "ready",
+  "order": 40,
+  "color": "#f4d98b",
+  "layout": "split",
+  "images": [
+    {
+      "de": "docs/screenshots/cover-editor.png",
+      "en": "docs/screenshots/cover-editor.png",
+      "alt": {
+        "de": "Cover-Editor mit zehn Vorschlägen für die erfundene Reihe Expedition Nordmeer",
+        "en": "Cover editor with ten suggestions for the invented series Expedition Nordmeer"
+      },
+      "caption": {
+        "de": "Zehn Cover zur Auswahl. Die Reihe „Expedition Nordmeer“ gibt es nicht, leider.",
+        "en": "Ten covers to pick from. Sadly, the series “Expedition Nordmeer” doesn’t exist."
+      }
+    },
+    {
+      "de": "docs/screenshots/suche.png",
+      "en": "docs/screenshots/suche.png",
+      "alt": {
+        "de": "Trefferliste der Mediathek-Suche, Hörfassungen gelb hinterlegt und mit Stern markiert",
+        "en": "Search results, with audio-described versions highlighted in yellow and starred"
+      },
+      "caption": {
+        "de": "Gelb und mit Stern: die Hörfassungen. Alle Titel sind erfunden.",
+        "en": "Yellow with a star: the audio-described versions. All titles are invented."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "Mediathek als Hörbuch",
+    "claim": "Fernsehen zum Zuhören",
+    "body": [
+      "Manche Doku braucht gar kein Bild. tv2m4b sucht in den Mediatheken von ARD, ZDF, ORF, SRF, ARTE und anderen und lädt die kleinste Fassung, es geht ja nur um den Ton. Heraus kommt ein Hörbuch in einer einzigen Datei, mit Kapiteln und Cover.",
+      "Richtig schön wird es mit Hörfassungen. Da erzählt eine Stimme, was gerade im Bild passiert. In der Suche stehen sie deshalb oben.",
+      "Aus mehreren Folgen wird auf Wunsch ein langes Hörbuch, das klappt auch mit eigenen Videos. Eine Stunde braucht rund 24 MB. Wer einen Audiobookshelf-Server oder WebDAV-Speicher hat, lädt die fertige Datei gleich dorthin."
+    ],
+    "limits": "Die Hörbücher sind für dich, nicht zum Weitergeben. Kopierschutz umgeht das Programm nicht, und was aus der Mediathek verschwunden ist, kann es auch nicht mehr holen. Ohne Untertitel bleiben die Kapitel namenlos.",
+    "needs": "Mac mit Apple-Chip ab macOS 15"
+  },
+  "en": {
+    "tagline": "TV shows as audiobooks",
+    "claim": "Television, for listening",
+    "body": [
+      "Some documentaries don’t need a picture. tv2m4b searches the media libraries of German-language public broadcasters such as ARD, ZDF, ORF, SRF and ARTE. It downloads the smallest version, since only the sound matters, and turns it into a single audiobook file with chapters and a cover.",
+      "It’s at its best with audio-described versions, where a voice tells you what’s happening on screen. That’s why they come first in the search.",
+      "Several episodes can become one long audiobook, and your own videos work too. An hour takes about 24 MB. If you have an Audiobookshelf server or WebDAV storage, the finished file can go straight there."
+    ],
+    "limits": "The audiobooks are for you, not for passing on. Copy protection stays intact, and once a programme has left the media library, it’s gone. Without subtitles the chapters have no names. The app itself is in German.",
+    "needs": "Mac with Apple silicon and macOS 15 or later"
+  },
+  "license": "MIT"
+}

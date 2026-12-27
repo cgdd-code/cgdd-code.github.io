@@ -1,0 +1,55 @@
+{
+  "name": "Checkmate Pulsbit ECG",
+  "status": "ready",
+  "order": 20,
+  "color": "#f7cfcb",
+  "layout": "wide",
+  "images": [
+    {
+      "de": "docs/images/de/large.png",
+      "en": "docs/images/en/large.png",
+      "alt": {
+        "de": "Drei Zeilen EKG auf rosa Millimeterpapier, markierte Herzschläge und ein Messzirkel mit 784 Millisekunden",
+        "en": "Three rows of ECG on pink millimetre paper with marked heartbeats and a caliper reading"
+      },
+      "caption": {
+        "de": "Künstliches EKG einer erfundenen Person. Oben links misst der Zirkel den Abstand zweier Schläge.",
+        "en": "A synthetic ECG of an invented person. At the top left, the caliper measures the gap between two beats."
+      }
+    },
+    {
+      "de": "docs/images/de/median.png",
+      "en": "docs/images/en/median.png",
+      "alt": {
+        "de": "Viele Herzschläge übereinandergelegt, die mittlere Kurve schwarz, drei abweichende Schläge orange",
+        "en": "Many heartbeats drawn on top of each other, the median in black, three odd ones in orange"
+      },
+      "caption": {
+        "de": "Alle Schläge übereinander. Orange sind die, die zu früh kamen.",
+        "en": "Every beat on top of the others. The orange ones came too early."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "EKGs lesen und archivieren",
+    "claim": "Das kleine EKG-Gerät, ausgelesen am eigenen Rechner",
+    "body": [
+      "Zum Checkme Plus gibt es vom Hersteller zwei Programme, und jedem fehlt etwas. Die Handy-App kann Bluetooth und wertet aus. Das Programm für den PC kann nur USB, wertet nichts aus und läuft nur unter Windows. So war es jedenfalls in den Versionen, die für dieses Projekt untersucht wurden.",
+      "Checkmate Pulsbit ECG holt die Aufnahmen über Kabel oder Funk und legt sie in ein lokales Archiv. Du siehst sie auf Millimeterpapier und misst mit dem Zirkel nach. Zwei offene Analysen schauen mit drauf, und der PDF-Bericht für die Praxis kommt maßstabsgetreu aus dem Drucker.",
+      "Wie das Gerät mit dem Computer spricht, musste erst herausgefunden werden. Das Ergebnis ist komplett aufgeschrieben. Wer lieber selbst etwas baut, kann direkt dort anfangen."
+    ],
+    "limits": "Die Analyse gibt Hinweise, keine Diagnosen. Etwa jede sechste normale Aufnahme kann einen Hinweis auf Vorhofflimmern bekommen, obwohl keins da ist. Bei Beschwerden also ab in die Praxis. Kein Medizinprodukt, nur für das Checkme Plus, und ohne jede Verbindung zu den Markeninhabern.",
+    "needs": "Mac mit Apple-Chip oder Windows, dazu ein Checkme Plus"
+  },
+  "en": {
+    "tagline": "Read and archive ECGs",
+    "claim": "A pocket ECG, read out on your own computer",
+    "body": [
+      "The maker of the Checkme Plus offers two programs, and each one is missing something. The phone app has Bluetooth and analysis. The PC program has USB only, analyses nothing and needs Windows. That was the state of the versions examined for this project, anyway.",
+      "Checkmate Pulsbit ECG fetches recordings by cable or wirelessly and files them in a local archive. You see them on millimetre paper and measure with a caliper. Two open analysis engines take a look as well, and the PDF report for your doctor prints true to scale.",
+      "How the device talks to a computer had to be worked out first. It’s all written down now, so if you’d rather build your own thing, start there."
+    ],
+    "limits": "The analysis gives hints, not diagnoses. Roughly one in six normal recordings may be flagged for atrial fibrillation when there is none. If something feels wrong, see a doctor. Not a medical device, made for the Checkme Plus only, and not connected with the trademark owners.",
+    "needs": "Mac with Apple silicon or Windows, plus a Checkme Plus"
+  }
+}

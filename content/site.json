@@ -1,0 +1,48 @@
+{
+  "verification": {
+    "google-site-verification": "YrLebgZTRsMXvmzjek1rUVztOkbaaMvXKFyPKBWP6H0",
+    "msvalidate.01": "FAEB2E672D676FDFBBD193542A453BAC"
+  },
+  "de": {
+    "title": "Teilweise recht nützliche Progrämmchen",
+    "metaTitle": "Teilweise recht nützliche Progrämmchen von cgdd-code",
+    "description": "Beatmungsdaten ansehen, EKGs archivieren, Screenshots wiederfinden, Dokus hören, Wikipedia als E-Book lesen: freie Programme, für die du kein Konto brauchst.",
+    "lead": "Für Beatmungsdaten, EKGs, Screenshots, Hörbücher und E-Books. Kostenlos, quelloffen, und ein Konto brauchst du nirgends.",
+    "howTitle": "Den Code hat eine KI geschrieben",
+    "how": [
+      "Den allergrößten Teil jedenfalls. Vibe Coding heißt das: Ein Mensch sagt, was das Programm können soll, und probiert aus, was dabei herauskommt. Getippt hat die KI, meistens Claude von Anthropic.",
+      "Automatische Tests laufen mit. Einen unabhängigen Code-Review kann aber keines der Projekte vorweisen. Es sind Hobbyprogramme ohne Garantie, und wer es genau wissen will, schaut in den Quellcode."
+    ],
+    "startTitle": "Dein Rechner wird erst mal warnen",
+    "start": [
+      "Apple und Microsoft wollen für eine Signatur Geld, und zwar jedes Jahr. Diese Programme haben keine. Beim ersten Öffnen melden sich deshalb macOS oder Windows. Wo du dann klickst, steht auf der Projektseite oder in der Anleitung im Repository.",
+      "Keine Lust darauf? atemAPNOE und WikiNachEpub laufen auch einfach im Browser."
+    ],
+    "indexTitle": "Alles auf einer Liste",
+    "contactTitle": "Etwas klemmt?",
+    "contact": [
+      "Dann schreib beim jeweiligen Projekt auf GitHub ein Issue. Häng aber bitte keine echten Beatmungsdaten oder EKGs an, denn dort kann jeder mitlesen."
+    ]
+  },
+  "en": {
+    "title": "Little programs, some of them rather useful",
+    "metaTitle": "Little programs by cgdd-code, some of them rather useful",
+    "description": "Look at ventilator data, archive ECGs, find old screenshots, listen to documentaries, read Wikipedia as an e-book. Free programs, no account needed.",
+    "lead": "For ventilator data, ECGs, screenshots, audiobooks and e-books. Free, open source, and none of them wants you to sign up.",
+    "howTitle": "An AI wrote the code",
+    "how": [
+      "Nearly all of it, anyway. It’s called vibe coding: a human says what the program should do and tries out whatever comes back. The typing was done by an AI, mostly Claude by Anthropic.",
+      "Automated tests run alongside. None of the projects can point to an independent code review, though. These are hobby programs without a guarantee, and if you want to know exactly what they do, the source is open."
+    ],
+    "startTitle": "Your computer will complain at first",
+    "start": [
+      "Apple and Microsoft charge for a signature, every single year. These programs don’t have one, so macOS or Windows will speak up the first time you open them. The project page or the guide in the repository tells you where to click.",
+      "Can’t be bothered? atemAPNOE and WikiNachEpub also run right in your browser."
+    ],
+    "indexTitle": "Everything on one list",
+    "contactTitle": "Something stuck?",
+    "contact": [
+      "Open an issue on GitHub, in the project it’s about. Please don’t attach real ventilator data or ECGs, because anyone can read along there."
+    ]
+  }
+}

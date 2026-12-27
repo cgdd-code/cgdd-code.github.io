@@ -1,0 +1,51 @@
+name: Projekte abgleichen
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      BRANCH: projekte-abgleichen
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run update -- --report "$RUNNER_TEMP/bericht.md"
+      - id: diff
+        run: |
+          git add -A content data assets
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      # Pull Requests des Bots starten keine weiteren Workflows, deshalb wird hier geprüft.
+      - if: steps.diff.outputs.changed == 'true'
+        run: |
+          npx playwright install --with-deps
+          npm run build:release
+          npm test
+      - if: steps.diff.outputs.changed == 'true'
+        name: Pull Request öffnen oder auffrischen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse -q --verify "origin/$BRANCH" >/dev/null && git log --format=%an "origin/main..origin/$BRANCH" | grep -qvF "github-actions[bot]"; then
+            echo "::warning::Auf $BRANCH liegen eigene Commits. Bitte erst mergen oder den Branch löschen."
+            exit 0
+          fi
+          git switch -C "$BRANCH"
+          git commit -m "Projektdaten abgleichen"
+          git push --force origin "$BRANCH"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/bericht.md"
+          else
+            gh pr create --head "$BRANCH" --base main --title "Projektdaten abgleichen" --body-file "$RUNNER_TEMP/bericht.md"
+          fi

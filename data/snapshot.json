@@ -1,0 +1,155 @@
+{
+  "owner": "cgdd-code",
+  "projects": {
+    "atemAPNOE": {
+      "public": true,
+      "description": "Offline browser app to analyse ResMed Stellar ventilator data (EDF) - daily charts, long-term statistics, data tables and exports (OSCAR CSV, JSON, CSV, Markdown, PDF). Deutsch und Englisch. Windows an Mac app using electron. Includes format reference. Vibecoded, tested only with a Stellar 150. Not a medical device.",
+      "url": "https://github.com/cgdd-code/atemAPNOE",
+      "homepage": "https://cgdd-code.github.io/atemAPNOE/",
+      "sitemap": false,
+      "license": "Unlicense",
+      "topics": [
+        "cpap",
+        "cpap-data",
+        "edf",
+        "offline-first",
+        "oscar",
+        "resmed",
+        "reverse-enginnering",
+        "sleep-apnea",
+        "ventilator"
+      ],
+      "version": "0.3.0",
+      "released": "2026-12-06",
+      "readmeHash": "005e7db825e5442c",
+      "pageHash": "96b77425104822fd",
+      "images": {
+        "docs/screenshots/de/03-zoom-tooltip.png": "616b3ba02c56efb3b5338e5c70c4e7e0a468569e",
+        "docs/screenshots/en/03-zoom-tooltip.png": "37879e675281ffacbe9033975d8ad2f35be525f2",
+        "docs/screenshots/de/06-overview.png": "8dedf837bf4db16263c35a464104b9bd3be65fa2",
+        "docs/screenshots/en/06-overview.png": "7de38e51b370acf4c6450ed662b6d8289aacff06"
+      }
+    },
+    "checkmate-pulsbit-ecg": {
+      "public": true,
+      "description": "Reads, archives and exports single-lead ECGs of a \"Checkme Plus\" (aka \"Pulsebit EX\") consumer device via (USB/BLE) + protocol documentation. Automatic analysis with two engines. Caliper. Median beat. Filters. Experimental, not a medical device. Not affiliated with the trademark owners. Vibecode. Mac/PC",
+      "url": "https://github.com/cgdd-code/checkmate-pulsbit-ecg",
+      "homepage": "https://cgdd-code.github.io/checkmate-pulsbit-ecg/",
+      "sitemap": true,
+      "license": "GPL-3.0",
+      "topics": [
+        "checkme",
+        "ecg",
+        "ecg-analysis",
+        "ecg-analyzer",
+        "ecg-classification",
+        "ecg-data",
+        "ecg-signal-python",
+        "ekg",
+        "pulsebit",
+        "reverse-enginnering"
+      ],
+      "version": "0.8.2",
+      "released": "2026-12-11",
+      "readmeHash": "27454580ddb9f45b",
+      "pageHash": "53ba705cb664f6f5",
+      "images": {
+        "docs/images/de/large.png": "0b5a85e066f34dc51b7ebea32e3955aff03616cd",
+        "docs/images/en/large.png": "8cf4953e6fec179a9a2de81a61c6f4776f1f36f1",
+        "docs/images/de/median.png": "8cc654c12893a85088d325f7f3d7944c88ebb729",
+        "docs/images/en/median.png": "7c43de6f6e5ef77092dff105eedc2f27ceabe75b"
+      }
+    },
+    "screentool": {
+      "public": true,
+      "description": "screentool-indexer (sti, macOS) und screentool-viewer (stv) · Search your screenshots offline, OCR, Local AI, Stay completely offline or store your screenshots encrypted with quantum-resistant encryption on your S3 storage, so you can access them from anywhere with the pwa-app. Use AI for questions or connect your agent via the built-in MCP server",
+      "url": "https://github.com/cgdd-code/screentool",
+      "homepage": "https://cgdd-code.github.io/screentool/",
+      "sitemap": true,
+      "license": "Apache-2.0",
+      "topics": [
+        "database",
+        "full-text-search",
+        "mcp-server",
+        "mcp-servers",
+        "offline-ai",
+        "offline-first",
+        "privacy-first",
+        "pwa-app",
+        "screenshot",
+        "screenshot-search"
+      ],
+      "version": "0.13.0",
+      "released": "2026-12-26",
+      "readmeHash": "b17b97475e1e57ce",
+      "pageHash": "ac5cc8eb1c4e2e50",
+      "images": {
+        "docs/bilder/stv-karten-de.png": "eea22154ce5ffe7e8dee3e9e02e7aad7faf1ddee",
+        "docs/bilder/stv-karten-en.png": "395a994c015554363ec059fd023daf8bf5e263c3",
+        "docs/bilder/stv-reise-de.png": "530b73d3224db467b1040c237a511257cc982039",
+        "docs/bilder/stv-reise-en.png": "73b0b3577e964149a633096f7489beff10c34530"
+      }
+    },
+    "tv2m4b-pub": {
+      "public": true,
+      "description": "tv2m4b macht aus Sendungen der öffentlich-rechtlichen Mediatheken M4B Hörbücher für unterwegs – besonders gut aus Hörfassungen (Audiodeskription), in denen eine Stimme beschreibt, was im Bild passiert. Webdav und Audiobookshelf upload. Cover Editor, Metadaten Editor. Versucht, halbwegs gute Kapitel zu bauen. Läuft auf deinem Mac.",
+      "url": "https://github.com/cgdd-code/tv2m4b-pub",
+      "homepage": "https://cgdd-code.github.io/tv2m4b-pub/",
+      "sitemap": true,
+      "license": null,
+      "topics": [
+        "audiobook",
+        "audiobook-converter",
+        "audiobook-creator",
+        "audiobook-generator",
+        "audiobook-maker",
+        "audiobookshelf",
+        "m4b",
+        "m4b-audiobook",
+        "m4b-converter",
+        "m4b-downloader",
+        "m4b-tool",
+        "mediathek",
+        "mediathekview"
+      ],
+      "version": "0.4.1",
+      "released": "2026-12-27",
+      "readmeHash": "660ae6d2f5834642",
+      "pageHash": "0d6378697adc634e",
+      "images": {
+        "docs/screenshots/cover-editor.png": "1aa40856083c608d3668fedb4b1f1e37632f6206",
+        "docs/screenshots/suche.png": "68e3f13ec9ec02694a824efaf0f6c944f98ca324"
+      }
+    },
+    "WikiNachEpub": {
+      "public": true,
+      "description": "WikiNachEpub: Turn Wikipedia articles and categories into EPUB 3.3 e-books, entirely in your browser using a single HTML file. Or run it as a Windows .exe or a Mac app, packaged with Tauri!  Features include a cover editor, metadata customization, custom introductions, image compression, e-reader presets, and workarounds for tables, MathML...",
+      "url": "https://github.com/cgdd-code/WikiNachEpub",
+      "homepage": "https://cgdd-code.github.io/WikiNachEpub/",
+      "sitemap": true,
+      "license": "MIT",
+      "topics": [
+        "ebook",
+        "ebook-converter",
+        "ebook-generator",
+        "ebook-reader",
+        "epub",
+        "kindle",
+        "kobo",
+        "offline-reading",
+        "wikipedia",
+        "wikipedia-to-epub"
+      ],
+      "version": "2.7.1",
+      "released": "2026-12-20",
+      "readmeHash": "7b8e7f0e5b2882bc",
+      "pageHash": "f64554ea5ce4613d",
+      "images": {
+        "site/images/hero-de.jpg": "efeebc99ab528021d458837a0d357db449f8a464",
+        "site/images/hero-en.jpg": "b79a003cd579365a9f341b1a0e4c2214724cd7a0",
+        "site/images/category-de.png": "352db3d7f1364b3e6ab5c066691186be5e06a9cd",
+        "site/images/category-en.png": "9443f05128852c6a6ed5b225a9581c21338ab411"
+      }
+    }
+  }
+}

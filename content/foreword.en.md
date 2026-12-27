@@ -1,0 +1,5 @@
+Everybody and their mother can write programs these days (or have them written) – surprise: so can I. My first attempts started from things I needed myself, and out fell some passably useful, passably functional and passably tested tools that I can imagine might help other people too.
+
+For example: I wanted to be able to read out my cheap little firecracker of an ECG gadget from China on my computer as well, via Bluetooth. Claude Code analysed the existing apps, and the result is some documentation on the mini ECG monitor AND a program with lots of analysis and archive functions – independent of the manufacturer.
+
+Or my terribly urgent need to lie by the pool on holiday and browse, offline on my e-reader, through all the articles that Wikipedia links to in [“List of people claimed to be Jesus”](https://en.wikipedia.org/wiki/List_of_people_claimed_to_be_Jesus). I had meant to use Wikipedia’s book function for that – turns out it no longer exists the way it used to. But now there’s WikiNachEpub as a halfway helpful replacement.
