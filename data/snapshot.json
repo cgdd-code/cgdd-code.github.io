@@ -60,6 +60,33 @@
         "docs/images/en/median.png": "7c43de6f6e5ef77092dff105eedc2f27ceabe75b"
       }
     },
+    "oerr-dl": {
+      "public": true,
+      "description": "Mediathek-Downloader für Mac und Windows: ARD, ZDF, ARTE, 3sat, DW und SRF durchsuchen, Serien laden und verkleinern",
+      "url": "https://github.com/cgdd-code/oerr-dl",
+      "homepage": "https://cgdd-code.github.io/oerr-dl/",
+      "sitemap": false,
+      "license": "GPL-3.0",
+      "topics": [
+        "3sat",
+        "ard",
+        "arte",
+        "av1",
+        "downloader",
+        "macos",
+        "mediathek",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "windows",
+        "zdf"
+      ],
+      "version": "0.9.2",
+      "released": "2026-12-30",
+      "readmeHash": "601790e35a912b87",
+      "pageHash": null,
+      "images": {}
+    },
     "screentool": {
       "public": true,
       "description": "screentool-indexer (sti, macOS) und screentool-viewer (stv) · Search your screenshots offline, OCR, Local AI, Stay completely offline or store your screenshots encrypted with quantum-resistant encryption on your S3 storage, so you can access them from anywhere with the pwa-app. Use AI for questions or connect your agent via the built-in MCP server",
