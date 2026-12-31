@@ -65,7 +65,7 @@
       "description": "Mediathek-Downloader für Mac und Windows: ARD, ZDF, ARTE, 3sat, DW und SRF durchsuchen, Serien laden und verkleinern",
       "url": "https://github.com/cgdd-code/oerr-dl",
       "homepage": "https://cgdd-code.github.io/oerr-dl/",
-      "sitemap": false,
+      "sitemap": true,
       "license": "GPL-3.0",
       "topics": [
         "3sat",
@@ -84,8 +84,11 @@
       "version": "0.9.2",
       "released": "2026-12-30",
       "readmeHash": "601790e35a912b87",
-      "pageHash": null,
-      "images": {}
+      "pageHash": "afae1ccd3afe592e",
+      "images": {
+        "site/bilder/garten.webp": "8015a09526f2a26e1efde3ee8deb762eaacef751",
+        "site/bilder/fertig.webp": "1a7d266a833f9d6b19d6e2effc7a8b520c129b7d"
+      }
     },
     "screentool": {
       "public": true,

@@ -1,9 +1,55 @@
 {
   "name": "oerr-dl",
-  "status": "draft",
-  "order": 60,
-  "color": "#dfe7e4",
-  "layout": "split",
-  "descriptionLang": "de",
-  "images": []
+  "status": "ready",
+  "order": 45,
+  "color": "#ddd3f0",
+  "layout": "flip",
+  "images": [
+    {
+      "de": "site/bilder/garten.webp",
+      "en": "site/bilder/garten.webp",
+      "alt": {
+        "de": "Trefferliste zum Suchwort Garten aus sechs Mediatheken, daneben Vorschaubild und Beschreibung einer Sendung",
+        "en": "Search results for the word Garten from six media libraries, with a preview picture and description of one show"
+      },
+      "caption": {
+        "de": "Einmal „Garten“ gesucht, sechs Sender gefragt. Die Sendungen sind erfunden.",
+        "en": "One search for “Garten” (garden), six broadcasters asked. The shows are invented."
+      }
+    },
+    {
+      "de": "site/bilder/fertig.webp",
+      "en": "site/bilder/fertig.webp",
+      "alt": {
+        "de": "Downloadliste mit fertigen Folgen der erfundenen Serie Die Inselwerft, jede von rund 340 auf rund 80 MB verkleinert",
+        "en": "Download list with finished episodes of the invented series Die Inselwerft, each shrunk from about 340 to about 80 MB"
+      },
+      "caption": {
+        "de": "Die ganze Staffel ist da und verkleinert. „Die Inselwerft“ lief allerdings nie im Fernsehen.",
+        "en": "The whole season, downloaded and shrunk. “Die Inselwerft” was never actually on TV."
+      }
+    }
+  ],
+  "de": {
+    "tagline": "Serien aus der Mediathek",
+    "claim": "Die ganze Staffel, bevor sie verschwindet",
+    "body": [
+      "Lief das jetzt bei ARTE oder bei 3sat? Egal. oerr-dl fragt ARD, ZDF, ARTE, 3sat, Deutsche Welle und SRF auf einmal und zeigt alle Treffer in einer Liste. Einzelne Filme lädst du mit einem Klick in die Downloadliste, ganze Staffeln am Stück. Die Dateien heißen danach so, dass du sie wiederfindest.",
+      "Das darf ruhig nachts passieren, etwa zwischen 22 und 6 Uhr. Reißt die Verbindung ab, probiert es das Programm von selbst weiter. Abonnierte Serien prüft es alle sechs Stunden auf neue Folgen, solange es läuft.",
+      "Wird der Platz knapp, packt oerr-dl die Videos nach dem Laden kleiner. Ein Krimi von 88 Minuten schrumpfte von 682 auf 334 MB und sah beinahe aus wie vorher. Dein Rechner ist damit aber eine Weile beschäftigt, und bei Sport oder Naturfilmen lohnt es sich oft kaum."
+    ],
+    "limits": "Die Sendungen sind urheberrechtlich geschützt, also nur für dich privat. Kopierschutz, Länder- und Alterssperren umgeht das Programm nicht. Ändert ein Sender seine Technik, kann etwas ausfallen, bis eine neue Version da ist. Mit den Sendern hat das Projekt nichts zu tun.",
+    "needs": "Mac mit Apple-Chip oder Windows 10/11 (64 Bit)"
+  },
+  "en": {
+    "tagline": "Search and save public TV",
+    "claim": "Get the whole season before it’s gone",
+    "body": [
+      "Public broadcasters in Germany, Austria and Switzerland put their programmes online for free, each on its own site and many only for a limited time. oerr-dl searches six of them at once: ARD, ZDF, ARTE, 3sat, Deutsche Welle and SRF. Pick a single film or take a whole season. The files get names you’ll still understand next year.",
+      "It can do the work while you sleep, say from 10 pm to 6 am. If the connection drops, it keeps trying. Follow a series and it looks for new episodes every six hours, as long as the program is running.",
+      "Short on space? oerr-dl can shrink videos after the download. One 88-minute crime drama went from 682 to 334 MB and looked almost the same. It does keep your computer busy for a while, and sports or nature films often gain little."
+    ],
+    "limits": "The programmes are protected by copyright, so keep them to yourself. Copy protection, country limits and age restrictions stay in place. When a broadcaster changes its technology, something may break until there’s a new version. The project isn’t affiliated with any broadcaster. The app itself is in German.",
+    "needs": "Mac with Apple silicon, or 64-bit Windows 10/11"
+  }
 }
