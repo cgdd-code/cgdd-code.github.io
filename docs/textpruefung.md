@@ -35,3 +35,5 @@ Zwei getrennte Läufe. Zuerst entstand eine Rohfassung aus READMEs und Projektse
 | Mac mit Apple-Chip, macOS 15 | READMEs screentool und tv2m4b |
 | Verschlüsselung nicht unabhängig geprüft | README screentool |
 | bei Hunderten Artikeln zäh | Projektseite WikiNachEpub |
+| sechs Sender, Abos alle sechs Stunden, 88 Minuten von 682 auf 334 MB | Projektseite oerr-dl |
+| Kopierschutz, Länder- und Alterssperren werden nicht umgangen | README oerr-dl |

@@ -6,8 +6,8 @@
   "de": {
     "title": "Teilweise recht nützliche Progrämmchen",
     "metaTitle": "Teilweise recht nützliche Progrämmchen von cgdd-code",
-    "description": "Beatmungsdaten ansehen, EKGs archivieren, Screenshots wiederfinden, Dokus hören, Wikipedia als E-Book lesen: freie Programme, für die du kein Konto brauchst.",
-    "lead": "Für Beatmungsdaten, EKGs, Screenshots, Hörbücher und E-Books. Kostenlos, quelloffen, und ein Konto brauchst du nirgends.",
+    "description": "Beatmungsdaten ansehen, EKGs archivieren, Screenshots wiederfinden, Dokus hören, Serien laden, Wikipedia als E-Book lesen: freie Programme, ganz ohne Konto.",
+    "lead": "Für Beatmungsdaten, EKGs, Screenshots, Mediatheken, Hörbücher und E-Books. Kostenlos, quelloffen, und ein Konto brauchst du nirgends.",
     "howTitle": "Den Code hat eine KI geschrieben",
     "how": [
       "Den allergrößten Teil jedenfalls. Vibe Coding heißt das: Ein Mensch sagt, was das Programm können soll, und probiert aus, was dabei herauskommt. Getippt hat die KI, meistens Claude von Anthropic.",
@@ -27,8 +27,8 @@
   "en": {
     "title": "Little programs, some of them rather useful",
     "metaTitle": "Little programs by cgdd-code, some of them rather useful",
-    "description": "Look at ventilator data, archive ECGs, find old screenshots, listen to documentaries, read Wikipedia as an e-book. Free programs, no account needed.",
-    "lead": "For ventilator data, ECGs, screenshots, audiobooks and e-books. Free, open source, and none of them wants you to sign up.",
+    "description": "Look at ventilator data, archive ECGs, find old screenshots, listen to documentaries, save TV series, read Wikipedia as an e-book. Free programs, no account needed.",
+    "lead": "For ventilator data, ECGs, screenshots, TV shows, audiobooks and e-books. Free, open source, and none of them wants you to sign up.",
     "howTitle": "An AI wrote the code",
     "how": [
       "Nearly all of it, anyway. It’s called vibe coding: a human says what the program should do and tries out whatever comes back. The typing was done by an AI, mostly Claude by Anthropic.",
